@@ -11,8 +11,8 @@
 #### Deployment Notes
 * No changes
 
-
-## In Development: Version: v3.8.1 <a id="in-development"></a>
+<a id="in-development"></a>
+## In Development: Version: v3.8.1 
 **Date: ???**
 
 #### New Features
