@@ -7,4 +7,4 @@ Welcome to the chronam wiki!
 
 | Release                                  | Date       | 
 | ---------------------------------------- | ---------- | 
-| v3.8.0](wiki/Release-Archive#v3.8.0)     | 2013-02-07 | 
+| [v3.8.0](wiki/Release-Archive#v3.8.0)     | 2013-02-07 | 
