@@ -25,7 +25,7 @@
 * Clean up added for used languages, subjects, and places in the database | trac 1349, 1307
 * Updates state list in search to include all states in 752 field | trac 1339
 * Jenkins Settings updated -- removes memorius
-* Install instructions & requirements updated 
+* Instructions consolidated into README.md and reformatted as Markdown for viewing on Github, with operating specific notes remaining in install_ubuntu.md and install_redhat.md. 
 
 #### Bugs Fixes 
 * Fixes - error displaying in holdings data that has been updated in the 21st century | trac 1331
@@ -39,7 +39,6 @@
 * Fixed search box stickiness - search term now doesn't disappear | trac 1340
 
 #### Deployment Notes
-* Instructions consolidated into README.md and reformatted as Markdown for viewing on Github, with operating specific notes remaining in install_ubuntu.md and install_redhat.md. 
 * Update awardees
  * django-admin.py loaddata initial_data.json
 * Rerun holding loader: `django-admin.py load_holdings`
@@ -48,4 +47,3 @@
  * New holdings loaded b/c blank descriptions allow
 * Reindex titles: `django-admin.py index_titles`
  * Updates solr doc to reflect changes
-
