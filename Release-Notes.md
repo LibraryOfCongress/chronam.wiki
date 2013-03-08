@@ -39,6 +39,7 @@
 * Fixed search box stickiness - search term now doesn't disappear | trac 1340
 
 #### Deployment Notes
+* Instructions consolidated into README.md and reformatted as Markdown for viewing on Github, with operating specific notes remaining in install_ubuntu.md and install_redhat.md. 
 * Update awardees
  * django-admin.py loaddata initial_data.json
 * Rerun holding loader: `django-admin.py load_holdings`
