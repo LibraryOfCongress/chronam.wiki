@@ -1,2 +1,2 @@
 Welcome to the chronam wiki!
-* [Release notes](../blob/master/CHANGELOG.md)
+* [Release notes](../chronam/blob/master/CHANGELOG.md)
