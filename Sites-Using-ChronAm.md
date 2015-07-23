@@ -1,6 +1,7 @@
 * http://chroniclingamerica.loc.gov
 * http://oregonnews.uoregon.edu/
 * http://nyshistoricnewspapers.org/
+* http://newspapers.digitalnc.org
 
 Library of Congress Quality Review:
 
