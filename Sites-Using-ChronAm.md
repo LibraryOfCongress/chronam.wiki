@@ -2,6 +2,7 @@
 * http://oregonnews.uoregon.edu/
 * http://nyshistoricnewspapers.org/
 * http://newspapers.digitalnc.org
+* http://montananewspapers.org/
 
 Library of Congress Quality Review:
 
